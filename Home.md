@@ -51,4 +51,21 @@ In the above screenshot we have three components.
 This enables the communication between the immediate neighboring network.
 ![pkt7](https://github.com/aakashraajkumar/packet-tracer-Assignment/assets/73184652/6bcda462-4341-4418-8912-4b3abd434326)
 
+By following the same logic and steps, communication can be established from one network to its immediate neighbor network.
 
+![pkt7](https://github.com/aakashraajkumar/packet-tracer-Assignment/assets/73184652/3884176e-27b2-4ea5-9fa5-d5f01b2d1783)
+
+But this does not mean that any network can communicate with any network. In our case network 192.168.1.0 cannot communicate with 192.169.1.0 and 192.168.2.0 cannot communicate with network 192.169.2.0
+
+We have to configure router again to make that happen.
+1.next hop field has to be updated to the destined network.
+2.Also next hope has to be updated to enter the network between two routers.
+
+![pkt8](https://github.com/aakashraajkumar/packet-tracer-Assignment/assets/73184652/8f74fdf1-b53c-4e63-8db6-b28f35a7a892)
+
+![pkt9](https://github.com/aakashraajkumar/packet-tracer-Assignment/assets/73184652/8def45bf-09d9-486e-b984-62befe5d8385)
+
+You might have also noticed the below field next to network address in static routes tab.
+![pkt 10](https://github.com/aakashraajkumar/packet-tracer-Assignment/assets/73184652/a3d95450-c738-48b7-89c0-5f188d46625c)
+
+This denotes the class to which the network belongs to. It could be class A or B or C or D or E.
